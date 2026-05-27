@@ -1,0 +1,10 @@
+C:\Users\13303\Desktop\SyncEditor\src\main\java\com\synceditor\client\ClientConnection.java
+C:\Users\13303\Desktop\SyncEditor\src\main\java\com\synceditor\client\ClientMain.java
+C:\Users\13303\Desktop\SyncEditor\src\main\java\com\synceditor\client\EditorFrame.java
+C:\Users\13303\Desktop\SyncEditor\src\main\java\com\synceditor\common\Message.java
+C:\Users\13303\Desktop\SyncEditor\src\main\java\com\synceditor\common\MessageType.java
+C:\Users\13303\Desktop\SyncEditor\src\main\java\com\synceditor\common\Protocol.java
+C:\Users\13303\Desktop\SyncEditor\src\main\java\com\synceditor\common\WordDocumentService.java
+C:\Users\13303\Desktop\SyncEditor\src\main\java\com\synceditor\server\DocumentManager.java
+C:\Users\13303\Desktop\SyncEditor\src\main\java\com\synceditor\server\ServerMain.java
+C:\Users\13303\Desktop\SyncEditor\src\main\java\com\synceditor\server\SyncServer.java
